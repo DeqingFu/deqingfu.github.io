@@ -51,12 +51,18 @@
 "sun":
   - firstname: ["Jiao"]
     url: https://sunjiao123sun.github.io/
+  - firstname: ["Weiwei"]
+    url: https://sunnweiwei.github.io/
 
 "wang":
   - firstname: ["Charles"]
     url: https://www.linkedin.com/in/charles-l-wang-354504245/
   - firstname: ["Sheng"]
     url: https://homes.cs.washington.edu/~swang/
+  - firstname: ["Zifeng"]
+    url: https://zifengwang.net/
+  - firstname: ["Junlin"]
+    url: https://isthatyou.github.io/
 
 "yue":
   - firstname: ["Kaiyu"]
@@ -141,6 +147,8 @@
 "chen":
   - firstname: ["Qingyu"]
     url: https://www.qingyuchen-lab.com/
+  - firstname: ["Sanxing"]
+    url: https://sanxing.ai/
 
 "das":
   - firstname: ["Abhimanyu"]
@@ -197,3 +205,7 @@
 "thain":
   - firstname: ["Nithum"]
     url: https://scholar.google.com/citations?user=4nIL4EIAAAAJ&hl=en
+
+"yin":
+  - firstname: ["Xunjian"]
+    url: https://xunjianyin.github.io/
