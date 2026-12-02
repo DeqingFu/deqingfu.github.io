@@ -55,6 +55,8 @@
 "wang":
   - firstname: ["Charles"]
     url: https://www.linkedin.com/in/charles-l-wang-354504245/
+  - firstname: ["Sheng"]
+    url: https://homes.cs.washington.edu/~swang/
 
 "yue":
   - firstname: ["Kaiyu"]
@@ -99,6 +101,8 @@
 "chang":
   - firstname: ["Ting-Yun"]
     url: https://terarachang.github.io/
+  - firstname: ["Serina"]
+    url: https://serinachang5.github.io/
 
 "dhingra":
   - firstname: ["Bhuwan"]
@@ -111,6 +115,8 @@
 "yang":
   - firstname: ["Chenghao"]
     url: https://yangalan123.github.io/
+  - firstname: ["Yiming"]
+    url: https://www.cs.cmu.edu/~yiming/
 
 "yogatama":
   - firstname: ["Dani"]
@@ -119,3 +125,75 @@
 "zhang":
   - firstname: ["Pengchuan"]
     url: https://pzzhang.github.io/pzzhang/
+
+"neubig":
+  - firstname: ["Graham"]
+    url: https://www.phontron.com/
+
+"asai":
+  - firstname: ["Akari"]
+    url: https://akariasai.github.io/
+
+"schneider":
+  - firstname: ["Jeff"]
+    url: https://www.cs.cmu.edu/~schneide/
+
+"chen":
+  - firstname: ["Qingyu"]
+    url: https://www.qingyuchen-lab.com/
+
+"das":
+  - firstname: ["Abhimanyu"]
+    url: https://sites.google.com/site/abhidas/
+
+"sanghavi":
+  - firstname: ["Sujay"]
+    url: https://sites.utexas.edu/sanghavi/
+
+"oymak":
+  - firstname: ["Samet"]
+    url: https://sota.engin.umich.edu/
+
+"kong":
+  - firstname: ["Weihao"]
+    url: https://weihaokong.github.io/
+
+"sen":
+  - firstname: ["Rajat"]
+    url: https://rajatsen91.github.io/
+
+"karimireddy":
+  - firstname: ["Sai Praneeth"]
+    url: https://spkreddy.org/
+
+"prakash":
+  - firstname: ["B. Aditya"]
+    url: https://faculty.cc.gatech.edu/~badityap/
+
+"carlsson":
+  - firstname: ["John"]
+    url: https://viterbi-web.usc.edu/~jcarlsso/
+
+"dong":
+  - firstname: ["Xin Luna"]
+    url: https://www.lunadong.com/
+
+"pang":
+  - firstname: ["Guan"]
+    url: https://scholar.google.com/citations?user=MYF_GpAAAAAJ&hl=en
+
+"juan":
+  - firstname: ["Da-Cheng"]
+    url: https://research.google/people/dachengjuan/
+
+"steenkiste":
+  - firstname: ["Sjoerd"]
+    url: https://www.sjoerdvansteenkiste.com/
+
+"qian":
+  - firstname: ["Crystal"]
+    url: https://research.google/people/108114/
+
+"thain":
+  - firstname: ["Nithum"]
+    url: https://scholar.google.com/citations?user=4nIL4EIAAAAJ&hl=en
