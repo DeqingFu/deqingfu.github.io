@@ -72,7 +72,7 @@ and privacy-preserving synthetic data generation
 (<a class="venue-tag" href="https://arxiv.org/abs/2507.16746">ICLR 2026</a>)</li>
 <li>Zero-shot tabular foundation models and self-evolving agentic pipelines built on them
 (<a class="venue-tag" href="https://arxiv.org/abs/2609.37959">Tech Report</a>,
-<a class="venue-tag" href="https://arxiv.org/abs/2609.37989">Preprint</a>)</li>
+<a class="venue-tag" href="https://arxiv.org/abs/2609.37989">ICLR 2027</a>)</li>
 <li>AI for Science: benchmarking autonomous research agents on frontier scientific problems
 (<a class="venue-tag" href="https://openssi.dev/frontier-ai4s/">FrontierAI4S</a>)</li>
 </ul>
